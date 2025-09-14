@@ -107,7 +107,7 @@
     padding: 15px 20px;
     border-radius: 12px;
     font-weight: bold;
-    font-size: 10px; /* <-- ปรับขนาดตัวอักษรที่นี่ */
+    font-size: 13px; /* <-- ปรับขนาดตัวอักษรที่นี่ */
     opacity: 1;
     transition: opacity 0.5s ease;
     z-index: 10000;
